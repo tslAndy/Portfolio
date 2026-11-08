@@ -270,7 +270,7 @@ Video:
 
 Video:
 
-[![](./Images/GJK.png)](https://www.youtube.com/wat
+[![](./Images/GJK.png)](https://www.youtube.com/watch?v=sfQyctKPglE)
 
 # Other
 
