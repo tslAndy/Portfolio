@@ -504,3 +504,9 @@ Video:
 **Repo**: https://github.com/tslAndy/BitmapRoaring
 - Implementation of bitmap roaring data structure
 
+
+## Compression
+**Repo**: https://github.com/tslAndy/Compression
+- Huffman coding with 3 types of saving metadata
+- LZ77 compression
+
