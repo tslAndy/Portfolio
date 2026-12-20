@@ -32,6 +32,7 @@ TLDR:
   - [N-body Barnes-Hut](https://github.com/tslAndy/Gravity)
 
 - **Uncategorized**
+  - [Ecosystem](https://github.com/tslAndy/Ecosystem)
   - [Timeroll](https://github.com/tslAndy/Timeroll)
   - [Marching Squares](https://github.com/tslAndy/MarchingSquares) 
   - [Warp Grid](https://github.com/tslAndy/WarpGrid)
@@ -46,6 +47,7 @@ TLDR:
   - [Multilayered Dual Grid](https://github.com/tslAndy/Dual-Grid)
   - [Voronoi generator with Poisson disc sampling](https://github.com/tslAndy/Voronoi)
   - [Bezier Curves drawing](https://github.com/tslAndy/Bezier)
+
 
 - **Trees** 
   - [L-System trees](https://github.com/tslAndy/LSystemTree) 
@@ -273,6 +275,16 @@ Video:
 [![](./Images/GJK.png)](https://www.youtube.com/watch?v=sfQyctKPglE)
 
 # Other
+
+## Ecosystem
+**Repo**: https://github.com/tslAndy/Ecosystem
+- Work In Progress, small simulation of different animals behaviours to learn Game AI.
+- Currently implemented:
+  - Persistance
+  - DI with Zenject
+  - Steering
+  - FSM
+  - Plants
 
 ## Timeroll
 **Repo**: https://github.com/tslAndy/Timeroll
